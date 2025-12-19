@@ -17,18 +17,21 @@
     "config": {
         "sort-packages": true
     },
+    "conflict": {
+        "drupal/marvin_composer_product": "*"
+    },
     "require": {
-        "php": ">=8.3",
+        "php": ">=8.4",
         "ext-dom": "*",
         "consolidation/robo": "^5.0",
-        "drupal/marvin": "4.x-dev",
-        "drupal/marvin_incubator": "4.x-dev",
-        "drupal/marvin_composer": "3.x-dev",
+        "drupal/marvin": "11.3.x-dev",
+        "drupal/marvin_incubator": "11.3.x-dev",
+        "drupal/marvin_composer": "11.3.x-dev",
         "sweetchuck/robo-composer": "4.x-dev"
     },
     "require-dev": {
         "behat/mink-goutte-driver": "^1.2",
-        "drush/drush": "^13.0",
+        "drush/drush": "^13.7",
         "mikey179/vfsstream": "^1.6",
         "phpspec/prophecy-phpunit": "^2.0",
         "phpunit/phpunit": "^10.0",
@@ -36,7 +39,7 @@
         "weitzman/drupal-test-traits": "dev-master#b902b579a99393dabd7eaad4f0041c9da7e29152"
     },
     "suggest": {
-        "drush/drush": "^13.0"
+        "drush/drush": "^13.7"
     },
     "autoload": {
         "psr-4": {

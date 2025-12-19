@@ -1,6 +1,6 @@
 parameters:
 	paths:
-		- ../Commands/
+		- ../MarvinLintComposerValidateCommand.php
 #		- ../src/
 #		- ../tests/src/
 	#excludePaths:
